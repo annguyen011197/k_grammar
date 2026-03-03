@@ -1,0 +1,5 @@
+{
+  "name": "KGrammarChecker",
+  "description": "A sophisticated grammar checking application with AI-powered analysis, history tracking, and customizable LLM provider settings.",
+  "requestFramePermissions": []
+}
